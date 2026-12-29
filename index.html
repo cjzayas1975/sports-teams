@@ -81,9 +81,11 @@
   .week h2{font-family:"Barlow Condensed",sans-serif;font-size:1.5rem;text-transform:uppercase;margin:0 0 4px}
   .week p.sub{color:var(--muted);margin:0 0 12px;font-size:.94rem}
   .week-list{display:flex;flex-direction:column}
-  .week-row{display:flex;gap:14px;align-items:baseline;padding:9px 0;border-top:1px solid var(--line);flex-wrap:wrap}
+  .week-row{display:flex;gap:14px;align-items:baseline;padding:7px 0;border-top:1px solid var(--line);flex-wrap:wrap;font-size:.96rem}
   .week-row:first-child{border-top:0}
-  .week-when{font-weight:800;white-space:nowrap;min-width:148px}
+  .week-month{font-family:"Barlow Condensed",sans-serif;font-size:1.08rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;margin:16px 0 2px;color:var(--muted)}
+  .week-month:first-child{margin-top:0}
+  .week-when{font-weight:800;white-space:nowrap;min-width:126px}
   .week-what{flex:1;min-width:200px}
   .week-what span{color:var(--muted)}
   .week-row.is-past{display:none}
@@ -128,18 +130,12 @@
   .btn + .btn{margin-left:8px}
   .next-strip{margin-top:14px;background:var(--surface2);border:1px dashed var(--line);border-radius:10px;padding:10px 12px;font-size:.92rem;color:var(--muted)}
   .next-strip strong{color:var(--ink)}
-  /* Dues */
-  .dues-total{display:flex;align-items:baseline;gap:10px;margin-top:8px}
-  .dues-total b{font-family:"Barlow Condensed",sans-serif;font-size:2.6rem;line-height:1}
-  .dues-total span{color:var(--muted);font-size:.9rem}
-  .dues-list{list-style:none;margin:12px 0 0;padding:0}
-  .dues-list li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-top:1px solid var(--line);font-size:.94rem}
-  .dues-list li:first-child{border-top:0}
-  .dues-list small{display:block;color:var(--muted);font-size:.8rem}
-  .dues-list strong{font-family:"Barlow Condensed",sans-serif;font-size:1.1rem;white-space:nowrap}
-  .bar{height:8px;background:var(--surface2);border-radius:999px;overflow:hidden;margin-top:12px;display:flex}
-  .bar i{display:block;height:100%}
-  .bar i:nth-child(1){background:#e30613;width:12.5%}.bar i:nth-child(2){background:#9a9a92;width:37.5%}.bar i:nth-child(3){background:#5c665f;width:25%}.bar i:nth-child(4){background:#2c332f;width:25%}
+  /* Detail list */
+  .detail-list{list-style:none;margin:12px 0 0;padding:0}
+  .detail-list li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-top:1px solid var(--line);font-size:.94rem}
+  .detail-list li:first-child{border-top:0}
+  .detail-list small{display:block;color:var(--muted);font-size:.8rem}
+  .detail-list strong{font-family:"Barlow Condensed",sans-serif;font-size:1.1rem;white-space:nowrap}
   .card p.foot{color:var(--muted);font-size:.88rem;margin:12px 0 0}
   /* Stats */
   .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
@@ -238,7 +234,7 @@
   .date-what{font-weight:600;font-size:.86rem;line-height:1.25}
   .date-what a{text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:3px}
   .dtag{font-size:.6rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:2px 6px;border-radius:999px;white-space:nowrap;border:1px solid var(--line);color:var(--muted)}
-  .dtag.pay{color:var(--red)} .dtag.next-tag{background:var(--red);color:#fff;border-color:var(--red)}
+  .dtag.next-tag{background:var(--red);color:#fff;border-color:var(--red)}
   @media(max-width:640px){ .date-row{grid-template-columns:92px 1fr auto;gap:6px;padding:6px 8px} .date-when{font-size:.78rem} .date-what{font-size:.82rem} }
   /* Action items */
   .fundraiser{background:var(--green);color:#eef5f0;border-radius:16px;padding:22px;position:relative;overflow:hidden;box-shadow:var(--shadow)}
@@ -306,17 +302,16 @@
       <a href="#week">This Week</a>
       <a class="nav-base" href="#baseball">⚾ Baseball</a>
       <a href="#hockey">🏒 Hockey</a>
-      <a class="nav-hock" href="https://team.ui.sportngin.com/team/11f18223-c97e-c36a-92dc-02816544704d/schedule" target="_blank" rel="noopener">Team Chats ↗</a>
     </nav>
   </div>
 </header>
 
 <main class="wrap" id="top">
-  <p class="last-refreshed">Last refreshed: Monday, December 28, 2026 at 2:30 AM PT</p>
+  <p class="last-refreshed">Last refreshed: Tuesday, December 29, 2026 at 2:30 AM PT</p>
   <!-- HERO -->
   <div class="hero">
     <h1>Two teams.<br><span class="r">One diamond</span> · <span class="g">one rink.</span></h1>
-    <p class="lede">The combined home for the Zayas family's two teams — Xavier's Lake Baseball Arsenal 13U Black and Zane's 18UC Jr Silvertips. Schedules, rosters, dues, action items, and team links for both, in one place.</p>
+    <p class="lede">The combined home for the Zayas family's two teams — Xavier's Lake Baseball Arsenal 13U Black and Zane's 18UC Jr Silvertips. Schedules, rosters, action items, and team links for both, in one place.</p>
     <div class="switcher" role="group" aria-label="Show team">
       <button class="switch-btn" type="button" data-view="all" aria-pressed="true">Both teams</button>
       <button class="switch-btn" type="button" data-view="baseball" aria-pressed="false">⚾ Baseball only</button>
@@ -339,7 +334,7 @@
           <h2>18UC Jr <span>Silvertips</span></h2>
           <p>Everett Youth Hockey · 18U Rec Division · Home: Angel of the Winds Arena, 2000 Hewitt Ave</p>
           <div class="tc-player"><span class="num">#16</span><div><b>Zane Zayas</b><span>18UC Jr Silvertips</span></div></div>
-          <div class="tc-next">Next game<strong>vs SJHA 18U Americans — Sat, Jan 9, 2027 · 9:30 AM · Angel of the Winds Community Ice Rink</strong></div>
+          <div class="tc-next">Next game<strong>vs SJHA 18U Americans — Sat, Jan 9, 2027 · 9:30 AM · Angel of the Winds Arena - Main</strong></div>
           <span class="tc-cta">Go to hockey ↓</span>
         </div>
       </a>
@@ -349,7 +344,7 @@
   <!-- THIS WEEK -->
   <section class="week" id="week" aria-labelledby="week-h">
     <h2 id="week-h">Coming up — both teams</h2>
-    <p class="sub" id="week-asof">As of Tuesday, December 22, 2026. Soonest first, across baseball and hockey.</p>
+    <p class="sub" id="week-asof">Soonest first, across baseball and hockey — every upcoming game, practice, and team event from the schedules below.</p>
     <div class="week-list" id="week-list">
       <div class="week-row" data-date="2026-12-02"><span class="week-when">Wed Dec 2 · Tonight</span><span class="week-what">Practice 6:50–8:05 PM — Community Rink, Everett <span>· RSVP in SportsEngine</span></span><span class="pill hock">Hockey</span></div>
       <div class="week-row" data-date="2026-12-02"><span class="week-when">Wed Dec 2 · Tonight</span><span class="week-what">Practice 6:15 PM — Sports Physical Therapy Lake Stevens</span><span class="pill base">Baseball</span></div>
@@ -364,98 +359,19 @@
       <div class="week-row" data-date="2026-12-19"><span class="week-when">Sat Dec 19</span><span class="week-what"><strong>Game at SJHA 18U Spartans</strong> 7:25–8:40 PM — Lynnwood Ice Center, Main Ice <span>· arrive 1 hour early</span></span><span class="pill hock">Hockey</span></div>
       <div class="week-row" data-date="2026-12-29"><span class="week-when">Tue Dec 29</span><span class="week-what">Practice 5:00 PM — The Sports Shed</span><span class="pill base">Baseball</span></div>
       <div class="week-row" data-date="2026-12-31"><span class="week-when">Thu Dec 31</span><span class="week-what">Practice 5:00 PM — The Sports Shed</span><span class="pill base">Baseball</span></div>
-      <div class="week-row" data-date="2027-01-09"><span class="week-when">Sat Jan 9</span><span class="week-what"><strong>Game vs SJHA 18U Americans</strong> 9:30–10:30 AM — Angel of the Winds Community Ice Rink</span><span class="pill hock">Hockey</span></div>
+      <div class="week-row" data-date="2027-01-09"><span class="week-when">Sat Jan 9</span><span class="week-what"><strong>Game vs SJHA 18U Americans</strong> 9:30–10:30 AM — Angel of the Winds Arena - Main</span><span class="pill hock">Hockey</span></div>
       <div class="week-row" data-date="2027-01-09"><span class="week-when">Sat Jan 9</span><span class="week-what"><strong>Game vs Sno-King 18U C Gachet</strong> 6:50–7:50 PM — Angel of the Winds Community Ice Rink</span><span class="pill hock">Hockey</span></div>
       <div class="week-row" data-date="2027-01-16"><span class="week-when">Sat Jan 16</span><span class="week-what"><strong>Apple Cup vs Wenatchee Jr Wild 18U</strong> 8:30–9:45 AM — Town Toyota Center, Community Rink, Wenatchee</span><span class="pill hock">Hockey</span></div>
       <div class="week-row" data-date="2027-01-16"><span class="week-when">Sat Jan 16</span><span class="week-what"><strong>Apple Cup vs SJHA 18U Spartans</strong> 5:30–6:45 PM — Town Toyota Center, Community Rink, Wenatchee</span><span class="pill hock">Hockey</span></div>
       <div class="week-row" data-date="2027-01-17"><span class="week-when">Sun Jan 17</span><span class="week-what"><strong>Apple Cup vs Semiahmoo Ravens 18U</strong> 11:30 AM–12:45 PM — Town Toyota Center, Community Rink, Wenatchee</span><span class="pill hock">Hockey</span></div>
+      <div class="week-row" data-date="2027-01-23"><span class="week-when">Sat Jan 23</span><span class="week-what"><strong>Team Event at CHE Arcade</strong> 4:00 PM — 19320 33rd Ave W, Ste 210</span><span class="pill base">Baseball</span></div>
       <div class="week-row" data-date="2027-01-23"><span class="week-when">Sat Jan 23</span><span class="week-what"><strong>Game at Sno-King 18U C Szabo</strong> 5:45–6:45 PM — Sno-King Ice Arena, Renton</span><span class="pill hock">Hockey</span></div>
       <div class="week-row" data-date="2027-01-29"><span class="week-when">Fri Jan 29</span><span class="week-what"><strong>18UC Jr Silvertips 50/50 Night!</strong> 5:00–9:00 PM — Angel of the Winds Arena <span>· Silvertips game</span></span><span class="pill hock">Hockey</span></div>
+      <div class="week-row" data-date="2027-02-13"><span class="week-when">Sat Feb 13</span><span class="week-what"><strong>Lake Baseball Poker Dinner &amp; Silent Auction</strong> 4:00 PM — Machias Meadows</span><span class="pill base">Baseball</span></div>
       <div class="week-row" data-date="2027-02-27" data-end="2027-02-28"><span class="week-when">Feb 27–28, 2027</span><span class="week-what"><strong>Top Tier Season Opener</strong> — first spring tournament, Puget Sound</span><span class="pill base">Baseball</span></div>
+      <div class="week-row" data-date="2027-03-20"><span class="week-when">Sat Mar 20</span><span class="week-what"><strong>Team Event: Paintball</strong> 3:00 PM — 3600 115th Ave SE, Snohomish</span><span class="pill base">Baseball</span></div>
     </div>
     <p class="week-empty hidden" id="week-empty">Nothing left in this list — check the full baseball and hockey schedules below for what's next.</p>
-  </section>
-
-  <!-- FAMILY TRAVEL TRACKER -->
-  <section id="travel" aria-labelledby="travel-h">
-    <div class="sec-head">
-      <div><h3 id="travel-h">Family <span class="r">Travel</span> <span class="g">Tracker</span></h3><p>The Zayas family's personal tournament travel tracker for 2027 — the hotels the family has booked or is holding for each trip. This is the family's own list, not a team-wide lodging list.</p></div>
-    </div>
-    <div class="travel-card">
-      <div class="travel-row">
-        <div class="travel-when">Jan 16–18, 2027</div>
-        <div>
-          <div class="travel-name">Apple Cup Tournament <span class="pill hock">Hockey · 18UC</span></div>
-          <div class="travel-city">Wenatchee, WA</div>
-          <div class="travel-hotel">Holiday Inn Express Wenatchee <span class="status done">Booked</span></div>
-          <div class="travel-hotel">SpringHill Suites by Marriott Wenatchee <span class="status pending">Hold · Refundable</span></div>
-        </div>
-      </div>
-      <div class="travel-row">
-        <div class="travel-when">Feb 27–28, 2027</div>
-        <div>
-          <div class="travel-name">Top Tier Season Opener <span class="pill base">Baseball · 13U</span></div>
-          <div class="travel-city">Puyallup / Tacoma / Lacey / Auburn, WA</div>
-          <div class="travel-hotel none">Day trip — no hotel booked</div>
-        </div>
-      </div>
-      <div class="travel-row">
-        <div class="travel-when">Mar 13–14, 2027</div>
-        <div>
-          <div class="travel-name">Top Tier St. Paddy's Day Bash <span class="pill base">Baseball · 13U</span></div>
-          <div class="travel-city">Greater Puget Sound, WA</div>
-          <div class="travel-hotel none">Day trip — no hotel booked</div>
-        </div>
-      </div>
-      <div class="travel-row">
-        <div class="travel-when">Apr 3–4, 2027</div>
-        <div>
-          <div class="travel-name">Triple Crown Sports Season Opener <span class="pill base">Baseball · 13U</span></div>
-          <div class="travel-city">Wenatchee / East Wenatchee, WA</div>
-          <div class="travel-hotel">Hilton Garden Inn Wenatchee <span class="status done">Confirmed</span></div>
-        </div>
-      </div>
-      <div class="travel-row">
-        <div class="travel-when">Apr 10–11, 2027</div>
-        <div>
-          <div class="travel-name">Top Tier Link Out the Sound <span class="pill base">Baseball · 13U</span></div>
-          <div class="travel-city">Puget Sound, WA</div>
-          <div class="travel-hotel none">Day trip — no hotel booked</div>
-        </div>
-      </div>
-      <div class="travel-row">
-        <div class="travel-when">Apr 17–18, 2027</div>
-        <div>
-          <div class="travel-name">WCP Season Kick-Off <span class="pill base">Baseball · 13U</span></div>
-          <div class="travel-city">Pasco / Tri-Cities, WA</div>
-          <div class="travel-hotel">Holiday Inn Express &amp; Suites Pasco-Tri Cities <span class="status done">Confirmed</span></div>
-        </div>
-      </div>
-      <div class="travel-row">
-        <div class="travel-when">Apr 24–25, 2027</div>
-        <div>
-          <div class="travel-name">Top Tier Puget Sound Spring Championship <span class="pill base">Baseball · 13U</span></div>
-          <div class="travel-city">Tacoma / Puyallup / Lacey / Auburn, WA</div>
-          <div class="travel-hotel none">Day trip — no hotel booked</div>
-        </div>
-      </div>
-      <div class="travel-row">
-        <div class="travel-when">May 8–9, 2027</div>
-        <div>
-          <div class="travel-name">Top Tier Bombs for Moms <span class="pill base">Baseball · 13U</span></div>
-          <div class="travel-city">Puget Sound, WA</div>
-          <div class="travel-hotel none">Day trip — no hotel booked</div>
-        </div>
-      </div>
-      <div class="travel-row">
-        <div class="travel-when">May 28–31, 2027</div>
-        <div>
-          <div class="travel-name">WCP Bend Memorial Day Blast <span class="pill base">Baseball · 13U</span></div>
-          <div class="travel-city">Bend / Redmond / Sisters, OR</div>
-          <div class="travel-hotel">Canyon Rim at Eagle Crest, Redmond <span class="status done">Booked</span></div>
-        </div>
-      </div>
-    </div>
   </section>
 
   <!-- ============ BASEBALL ============ -->
@@ -474,7 +390,7 @@
       </div>
     </div>
 
-    <div class="widgets">
+    <div class="widgets" style="grid-template-columns:1fr">
       <article class="card">
         <div class="kicker red">Next Tournament · Countdown</div>
         <h3>Top Tier Season Opener</h3>
@@ -489,32 +405,6 @@
         <a class="btn btn-red" href="https://baseball.exposureevents.com/273202/top-tier-season-opener" target="_blank" rel="noopener">Tournament Details ↗</a>
         <a class="btn btn-ghost" href="#baseball-dates">All Dates</a>
       </article>
-      <article class="card" aria-label="Baseball team dues">
-        <div class="kicker red">Team Dues</div>
-        <h3>Payment Summary</h3>
-        <div class="dues-total"><b>$2,000</b><span>total per player<br>for the season</span></div>
-        <div class="bar" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-        <ul class="dues-list">
-          <li><div>Payment 1<small>Due July 31, 2026 · with accepted offer</small></div><strong>$250</strong></li>
-          <li><div>Payment 2<small>Due August 31, 2026</small></div><strong>$750</strong></li>
-          <li><div>Payment 3<small>Due September 30, 2026</small></div><strong>$500</strong></li>
-          <li><div>Payment 4<small>Due October 31, 2026</small></div><strong>$500</strong></li>
-        </ul>
-        <p class="foot">Pay via <a href="https://www.zeffy.com/en-US/ticketing/13u-anderson-lake-bsb-arsenal-2026-2027-dues" target="_blank" rel="noopener">Zeffy — player dues</a> · <a href="https://www.zeffy.com/en-US/ticketing/13-anderson-lake-bsb-raffle" target="_blank" rel="noopener">Raffle fundraiser</a></p>
-      </article>
-    </div>
-
-    <div class="cta-row">
-      <div class="cta base">
-        <h3>Team Chat — Baseball</h3>
-        <p>Scores, schedule, livestreams, and the team chat live in the GameChanger app.</p>
-        <a class="gc-btn" href="https://web.gc.com/teams/nMbatpySRgm9/2026-fall-lake-baseball---arsenal-13u-black" target="_blank" rel="noopener">Team Chat on GameChanger ↗</a>
-      </div>
-      <div class="cta plain">
-        <h3>Follow the Team</h3>
-        <p>Photos, scores, and updates all season long on the Lake Baseball Facebook page.</p>
-        <a class="fb-btn" href="https://www.facebook.com/61590269262437" target="_blank" rel="noopener">Lake Baseball on Facebook ↗</a>
-      </div>
     </div>
 
     <!-- Baseball schedule -->
@@ -538,7 +428,7 @@
       </div>
     </div>
     <div data-bgroup="pe" style="margin-top:18px">
-      <details open>
+      <details>
         <summary><span>November 2026</span><span class="count">1 event</span></summary>
         <div style="overflow-x:auto"><table class="pe-table">
           <tr data-bcat="events"><td class="d">Sun, Nov 22</td><td class="t">10:30 AM</td><td><strong>Pictures</strong> — Lake Stevens High School</td></tr>
@@ -661,14 +551,6 @@
         </div>
       </details>
       <details>
-        <summary><span>Make Payments</span><span class="count">Dues &amp; fundraiser</span></summary>
-        <div class="detail-body">
-          <p><a href="https://www.zeffy.com/en-US/ticketing/13u-anderson-lake-bsb-arsenal-2026-2027-dues" target="_blank" rel="noopener">Player Dues — Zeffy ↗</a><br><a href="https://www.zeffy.com/en-US/ticketing/13-anderson-lake-bsb-raffle" target="_blank" rel="noopener">Raffle Fundraiser — Zeffy ↗</a></p>
-          <p><strong>Total Player Dues $2,000</strong> — $250 with accepted offer · $750 Aug 31 · $500 Sep 30 · $500 Oct 31</p>
-          <a class="open-link" href="https://lily-lint-f2b.notion.site/Make-Payments-Team-Dues-Fundraiser-etc-3bf1b52f76b980e9bb88cf73d4a3df9e" target="_blank" rel="noopener">Open in Notion ↗</a>
-        </div>
-      </details>
-      <details>
         <summary><span>Documents (Google Drive)</span><span class="count">Forms &amp; files</span></summary>
         <div class="detail-body"><p><a href="https://drive.google.com/drive/folders/1MMQbJGwDv66tv4il8iiJfKPogzOjAcW7" target="_blank" rel="noopener">Team Folder — Google Drive ↗</a></p><a class="open-link" href="https://lily-lint-f2b.notion.site/Documents-Google-Drive-3bd1b52f76b980aab0bec297bbc400a9" target="_blank" rel="noopener">Open in Notion ↗</a></div>
       </details>
@@ -705,22 +587,17 @@
 
     <!-- Baseball important dates -->
     <div class="sec-head" id="baseball-dates">
-      <div><h3>Important <span class="r">Dates</span> — Baseball</h3><p id="bDatesCount">16 dates · 2026–27 season</p></div>
+      <div><h3>Important <span class="r">Dates</span> — Baseball</h3><p id="bDatesCount">12 dates · 2026–27 season</p></div>
       <div class="filters" role="group" aria-label="Filter baseball dates">
         <button class="filter-btn red dfilter" type="button" data-dfilter="all" aria-pressed="true">All</button>
-        <button class="filter-btn red dfilter" type="button" data-dfilter="payments" aria-pressed="false">Payments</button>
         <button class="filter-btn red dfilter" type="button" data-dfilter="tournaments" aria-pressed="false">Tournaments</button>
         <button class="filter-btn red dfilter" type="button" data-dfilter="deadlines" aria-pressed="false">Deadlines</button>
       </div>
     </div>
     <div class="dates-card" id="bDatesList">
-      <div class="date-row" data-cat="payments" data-date="2026-07-31"><div class="date-when">July 31, 2026</div><div class="date-what">Payment 1 ($250) Due (with accepted offer)</div><span class="dtag pay">Payment</span></div>
       <div class="date-row" data-cat="deadlines" data-date="2026-08-15"><div class="date-when">August 15, 2026</div><div class="date-what">Practice Jersey &amp; Hat Order Due</div><span class="dtag">Deadline</span></div>
       <div class="date-row" data-cat="deadlines" data-date="2026-08-31"><div class="date-when">August 31, 2026</div><div class="date-what">Athlete Contracts Due</div><span class="dtag">Deadline</span></div>
-      <div class="date-row" data-cat="payments" data-date="2026-08-31"><div class="date-when">August 31, 2026</div><div class="date-what">Payment 2 ($750) Due</div><span class="dtag pay">Payment</span></div>
       <div class="date-row" data-cat="deadlines" data-date="2026-09-01"><div class="date-when">September 1, 2026</div><div class="date-what">Uniform Order</div><span class="dtag">Deadline</span></div>
-      <div class="date-row" data-cat="payments" data-date="2026-09-30"><div class="date-when">September 30, 2026</div><div class="date-what">Payment 3 ($500) Due</div><span class="dtag pay">Payment</span></div>
-      <div class="date-row" data-cat="payments" data-date="2026-10-31"><div class="date-when">October 31, 2026</div><div class="date-what">Payment 4 ($500) Due</div><span class="dtag pay">Payment</span></div>
       <div class="date-row" data-cat="deadlines" data-date="2027-02-01"><div class="date-when">February 1, 2027</div><div class="date-what">Volunteer Hours (5 hrs) Due</div><span class="dtag">Deadline</span></div>
       <div class="date-row" data-cat="tournaments" data-date="2027-02-27"><div class="date-when">Feb 27–28, 2027</div><div class="date-what"><a href="https://baseball.exposureevents.com/273202/top-tier-season-opener" target="_blank" rel="noopener">Top Tier Season Opener (Puget Sound)</a></div><span class="dtag">Tournament</span></div>
       <div class="date-row" data-cat="tournaments" data-date="2027-03-13"><div class="date-when">Mar 13–14, 2027</div><div class="date-what">Top Tier St. Paddy's Day Bash (per GameChanger schedule)</div><span class="dtag">Tournament</span></div>
@@ -734,6 +611,88 @@
     <p style="color:var(--muted);font-size:.86rem;margin:10px 2px 0">Past dates dim automatically; the next upcoming date is highlighted. The Bend trip is May 28–31, 2027 — WCP is stay-to-play via Event Connect, so confirm lodging requirements with the coach.</p>
   </section>
   </div>
+
+  <!-- FAMILY TRAVEL TRACKER -->
+  <section id="travel" aria-labelledby="travel-h">
+    <div class="sec-head">
+      <div><h3 id="travel-h">Family <span class="r">Travel</span> <span class="g">Tracker</span></h3><p>The Zayas family's personal tournament travel tracker for 2027 — the hotels the family has booked or is holding for each trip. This is the family's own list, not a team-wide lodging list.</p></div>
+    </div>
+    <div class="travel-card">
+      <div class="travel-row">
+        <div class="travel-when">Jan 16–18, 2027</div>
+        <div>
+          <div class="travel-name">Apple Cup Tournament <span class="pill hock">Hockey · 18UC</span></div>
+          <div class="travel-city">Wenatchee, WA</div>
+          <div class="travel-hotel">Holiday Inn Express Wenatchee <span class="status done">Booked</span></div>
+          <div class="travel-hotel">SpringHill Suites by Marriott Wenatchee <span class="status pending">Hold · Refundable</span></div>
+        </div>
+      </div>
+      <div class="travel-row">
+        <div class="travel-when">Feb 27–28, 2027</div>
+        <div>
+          <div class="travel-name">Top Tier Season Opener <span class="pill base">Baseball · 13U</span></div>
+          <div class="travel-city">Puyallup / Tacoma / Lacey / Auburn, WA</div>
+          <div class="travel-hotel none">Day trip — no hotel booked</div>
+        </div>
+      </div>
+      <div class="travel-row">
+        <div class="travel-when">Mar 13–14, 2027</div>
+        <div>
+          <div class="travel-name">Top Tier St. Paddy's Day Bash <span class="pill base">Baseball · 13U</span></div>
+          <div class="travel-city">Greater Puget Sound, WA</div>
+          <div class="travel-hotel none">Day trip — no hotel booked</div>
+        </div>
+      </div>
+      <div class="travel-row">
+        <div class="travel-when">Apr 3–4, 2027</div>
+        <div>
+          <div class="travel-name">Triple Crown Sports Season Opener <span class="pill base">Baseball · 13U</span></div>
+          <div class="travel-city">Wenatchee / East Wenatchee, WA</div>
+          <div class="travel-hotel">Hilton Garden Inn Wenatchee <span class="status done">Confirmed</span></div>
+        </div>
+      </div>
+      <div class="travel-row">
+        <div class="travel-when">Apr 10–11, 2027</div>
+        <div>
+          <div class="travel-name">Top Tier Link Out the Sound <span class="pill base">Baseball · 13U</span></div>
+          <div class="travel-city">Puget Sound, WA</div>
+          <div class="travel-hotel none">Day trip — no hotel booked</div>
+        </div>
+      </div>
+      <div class="travel-row">
+        <div class="travel-when">Apr 17–18, 2027</div>
+        <div>
+          <div class="travel-name">WCP Season Kick-Off <span class="pill base">Baseball · 13U</span></div>
+          <div class="travel-city">Pasco / Tri-Cities, WA</div>
+          <div class="travel-hotel">Holiday Inn Express &amp; Suites Pasco-Tri Cities <span class="status done">Confirmed</span></div>
+        </div>
+      </div>
+      <div class="travel-row">
+        <div class="travel-when">Apr 24–25, 2027</div>
+        <div>
+          <div class="travel-name">Top Tier Puget Sound Spring Championship <span class="pill base">Baseball · 13U</span></div>
+          <div class="travel-city">Tacoma / Puyallup / Lacey / Auburn, WA</div>
+          <div class="travel-hotel none">Day trip — no hotel booked</div>
+        </div>
+      </div>
+      <div class="travel-row">
+        <div class="travel-when">May 8–9, 2027</div>
+        <div>
+          <div class="travel-name">Top Tier Bombs for Moms <span class="pill base">Baseball · 13U</span></div>
+          <div class="travel-city">Puget Sound, WA</div>
+          <div class="travel-hotel none">Day trip — no hotel booked</div>
+        </div>
+      </div>
+      <div class="travel-row">
+        <div class="travel-when">May 28–31, 2027</div>
+        <div>
+          <div class="travel-name">WCP Bend Memorial Day Blast <span class="pill base">Baseball · 13U</span></div>
+          <div class="travel-city">Bend / Redmond / Sisters, OR</div>
+          <div class="travel-hotel">Canyon Rim at Eagle Crest, Redmond <span class="status done">Booked</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <!-- ============ HOCKEY ============ -->
   <div data-team-section="hockey">
@@ -764,44 +723,34 @@
       <article class="card" style="background:var(--green);color:#eef5f0;border-color:var(--green)">
         <div class="kicker green" style="color:var(--gold)">Next Game · Home</div>
         <h3 style="font-size:1.8rem">vs SJHA 18U Americans</h3>
-        <p style="color:#d7e5db;margin:6px 0 0"><strong style="color:#fff">Saturday, January 9, 2027 · 9:30–10:30 AM</strong><br>Angel of the Winds Community Ice Rink<br>2000 Hewitt Ave, Everett, WA 98201 · Arrive 1 hour early</p>
+        <p style="color:#d7e5db;margin:6px 0 0"><strong style="color:#fff">Saturday, January 9, 2027 · 9:30–10:30 AM</strong><br>Angel of the Winds Arena - Main<br>2000 Hewitt Ave, Everett, WA 98201 · Arrive 1 hour early</p>
         <div class="count-grid" role="timer" aria-label="Countdown to next hockey game on January 9, 2027">
           <div class="count-box" style="background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.18);color:#fff"><b id="h-cd-d">—</b><span style="color:#c8d8cd">Days</span></div>
           <div class="count-box" style="background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.18);color:#fff"><b id="h-cd-h">—</b><span style="color:#c8d8cd">Hours</span></div>
           <div class="count-box" style="background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.18);color:#fff"><b id="h-cd-m">—</b><span style="color:#c8d8cd">Mins</span></div>
           <div class="count-box" style="background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.18);color:#fff"><b id="h-cd-s">—</b><span style="color:#c8d8cd">Secs</span></div>
         </div>
-        <a class="btn" style="background:#fff;color:var(--green)" href="https://www.google.com/maps/search/?api=1&query=Angel+of+the+Winds+Community+Ice+Rink+2000+Hewitt+Ave+Everett+WA+98201" target="_blank" rel="noopener">Get Directions →</a>
+        <a class="btn" style="background:#fff;color:var(--green)" href="https://www.google.com/maps/search/?api=1&query=Angel+of+the+Winds+Arena+-+Main+2000+Hewitt+Ave+Everett+WA+98201" target="_blank" rel="noopener">Get Directions →</a>
       </article>
       <article class="card">
         <div class="kicker green">On the Ice This Week</div>
-        <h3>Hockey · Nov 23–30</h3>
-        <ul class="dues-list">
-          <li><div>Mon Nov 23 · Tonight<small>Practice · Community Rink, Everett</small></div><strong>8:30 PM</strong></li>
-          <li><div>Wed Nov 25<small>Practice · Community Rink, Everett</small></div><strong>6:50 PM</strong></li>
-          <li><div>Thu Nov 26<small>Thanksgiving — team listing, all day</small></div><strong>—</strong></li>
-          <li><div>Sat Nov 28<small>Full-ice practice · Community Rink</small></div><strong>6:50 PM</strong></li>
-          <li><div>Mon Nov 30<small>Practice · Zamboni Side + fundraiser deadline</small></div><strong>8:25 PM</strong></li>
+        <h3 id="ice-range">Hockey · Dec 28 – Jan 11, 2027</h3>
+        <ul class="detail-list" id="ice-list">
+          <li><div>Mon Jan 4<small>Practice · Everett</small></div><strong>8:30 PM</strong></li>
+          <li><div>Wed Jan 6<small>Practice · Everett</small></div><strong>6:50 PM</strong></li>
+          <li><div>Sat Jan 9<small>Game vs SJHA 18U Americans · Angel of the Winds Arena - Main</small></div><strong>9:30 AM</strong></li>
+          <li><div>Sat Jan 9<small>Game vs Sno-King 18U C Gachet · Angel of the Winds Community Ice Rink</small></div><strong>6:50 PM</strong></li>
+          <li><div>Mon Jan 11<small>Practice · Everett</small></div><strong>8:30 PM</strong></li>
         </ul>
-        <a class="btn btn-green" href="https://team.ui.sportngin.com/team/11f18223-c97e-c36a-92dc-02816544704d/schedule" target="_blank" rel="noopener">💬 Team Chat — SportsEngine ↗</a>
-        <p class="foot">Team chat lives in SportsEngine (app / Team Center only) — open the team page, sign in, then use the Chat tab.</p>
       </article>
     </div>
 
     <!-- Hockey action items -->
     <div class="sec-head"><div><h3>Action Items <span class="g">— Hockey</span></h3><p>From the SportsEngine team chat (Sep 26 – Dec 22, 2026, read Dec 22 through 8:32 AM). Statuses as of Dec 22, 2026 — confirm anything time-sensitive in the team chat.</p></div></div>
-    <article class="fundraiser">
-      <span class="due">Done</span>
-      <h4>Team fundraiser — David's Cookies &amp; Cinnabon</h4>
-      <p>Orders closed <strong style="color:#fff">Mon Nov 30, 2026</strong> — handled. Run by Youth Hockey Partners of Everett — every order supported the team.</p>
-    </article>
     <div class="actions-grid">
       <article class="action-card"><div class="top"><div><h4>RSVP — player availability</h4><div class="when">Before every practice &amp; game</div></div><span class="status ongoing">Ongoing</span></div><p>Update availability in SportsEngine ahead of each practice and game. Players arrive 1 hour before games.</p></article>
-      <article class="action-card"><div class="top"><div><h4>Hockey Night Out — group tickets</h4><div class="when">Sun · Dec 13, 2026</div></div><span class="status done">Settled</span></div><p>Everett Silvertips vs. Penticton at Angel of the Winds Arena. Settled: Sun Dec 13, 2026, 4:00–7:00 PM, green section, $22/ticket, $88 paid for 4 (Zayas).</p></article>
       <article class="action-card"><div class="top"><div><h4>Apple Cup hotel — Wenatchee</h4><div class="when">Jan 16–18, 2027</div></div><span class="status done">Booked ✓</span></div><p><strong>Booked for the Zayas family:</strong> Holiday Inn Express Wenatchee, 1921 N. Wenatchee Ave — team rate “18UC Everett Jr Silvertips WAHA” (code <strong>EJS</strong>), $174/night, <strong>$392.88 total</strong> incl. taxes/fees, 2 queen beds, free breakfast, pay at property. For other families, Elycia shared the team booking link in the chat Nov 26 — rates are good until Dec 16. <a href="https://www.ihg.com/redirect?path=rates&amp;brandCode=EX&amp;regionCode=1&amp;localeCode=en&amp;checkInMonthYear=122026&amp;checkInDate=15&amp;checkOutDate=18&amp;checkOutMonthYear=122026&amp;hotelCode=WTCWA&amp;GPC=EJS&amp;numberOfAdults=1&amp;numberOfRooms=1&amp;adjustMonth=false&amp;showApp=true&amp;monthIndex=00" target="_blank" rel="noopener">Team booking link →</a></p></article>
-      <article class="action-card"><div class="top"><div><h4>Wild game — group tickets</h4><div class="when">Apple Cup weekend · Jan 16–18, 2027</div></div><span class="status done">Settled</span></div><p>Elycia Hansen will <strong>not</strong> arrange group tickets for the Wild game during the Apple Cup weekend — it overlaps the Saturday Apple Cup game and consolation-game placement.</p></article>
       <article class="action-card"><div class="top"><div><h4>Game-day volunteers</h4><div class="when">Every home game</div></div><span class="status ongoing">Ongoing</span></div><p>Each home game needs a clock operator, scoresheet, penalty box, and music. Elycia offers clock training at practice.</p></article>
-      <article class="action-card"><div class="top"><div><h4>Dec 19 game — penalty box</h4><div class="when">Sat · Dec 19, 2026</div></div><span class="status done">Done</span></div><p>The penalty box for the Dec 19 game was filled by Jacob O’Dea. The Dec 19 RSVP reminder is now past.</p></article>
       <article class="action-card"><div class="top"><div><h4>Home tournament staffing</h4><div class="when">Feb 13–14, 2027</div></div><span class="status pending">Coming up</span></div><p>Families will need to staff all games on both rinks during the home tournament weekend. No sign-up posted yet.</p></article>
       <article class="action-card"><div class="top"><div><h4>Team photos for EYH social media</h4><div class="when">No deadline</div></div><span class="status ongoing">Ongoing</span></div><p>Post team photos in the SportsEngine team chat so they can be shared on Everett Youth Hockey social media.</p></article>
       <article class="action-card"><div class="top"><div><h4>18UC Jr Silvertips 50/50 Night!</h4><div class="when">Fri · Jan 29, 2027 · 5:00–9:00 PM</div></div><span class="status pending">On the calendar</span></div><p>Team 50/50 night at Angel of the Winds Arena during the Silvertips game — details in Events below.</p></article>
@@ -844,7 +793,6 @@
     <!-- Hockey events -->
     <div class="sec-head"><div><h3>Tournaments &amp; Team Events <span class="g">— Hockey</span></h3><p>Beyond league play — tournament weekends and team nights from the SportsEngine calendar.</p></div></div>
     <div class="events-grid">
-      <article class="event-card"><div class="when">Sun · Dec 13, 2026 · 4:00 PM</div><h4>Hockey Night Out at the Silvertips</h4><p>Everett Silvertips vs. Penticton at Angel of the Winds Arena, Main Ice.</p></article>
       <article class="event-card"><div class="when">Sat · Jan 16 – Sun · Jan 17, 2027</div><h4>Apple Cup Tournament — Wenatchee</h4><p>Round robin games at Town Toyota Center, Community Rink (added to the schedule by manager Elycia Hansen on Dec 11, 2026):</p><p>Sat Jan 16, 8:30–9:45 AM vs Wenatchee Jr Wild 18U<br>Sat Jan 16, 5:30–6:45 PM vs SJHA 18U Spartans<br>Sun Jan 17, 11:30 AM–12:45 PM vs Semiahmoo Ravens 18U</p></article>
       <article class="event-card"><div class="when">Fri · Jan 29, 2027 · 5:00–9:00 PM</div><h4>18UC Jr Silvertips 50/50 Night!</h4><p>Team 50/50 night at Angel of the Winds Arena during the Silvertips game.</p></article>
       <article class="event-card"><div class="when">Fri · Apr 2, 2027 · 5:00 PM</div><h4>Daffodil Tournament Weekend</h4><p>Tournament weekend — opponent and rink TBD in SportsEngine.</p></article>
@@ -853,14 +801,48 @@
     <div style="margin-top:14px">
       <a class="link-btn" href="https://www.everettyouthhockey.com/page/show/9637948-18uc-jr-silvertips" target="_blank" rel="noopener">EYH team page — roster, schedule, standings ↗</a>
       <a class="link-btn secondary" href="https://team.ui.sportngin.com/team/11f18223-c97e-c36a-92dc-02816544704d/schedule" target="_blank" rel="noopener">SportsEngine team schedule (sign-in) ↗</a>
-      <a class="link-btn secondary" href="https://www.facebook.com/share/1AEdr7VnQw/?mibextid=wwXIfr" target="_blank" rel="noopener">Everett Youth Hockey on Facebook ↗</a>
     </div>
   </section>
   </div>
 
+  <!-- TEAM CHAT & FOLLOW — closing follow-up area -->
+  <section id="follow-up" aria-labelledby="follow-up-h">
+    <div class="sec-head">
+      <div><h3 id="follow-up-h">Team Chat <span class="r">&amp;</span> <span class="g">Follow the Teams</span></h3><p>The chats and social pages for following up with both teams.</p></div>
+    </div>
+    <div class="cta-row" style="margin-top:0">
+      <div class="cta base" data-team-section="baseball">
+        <h3>Team Chat — Baseball</h3>
+        <p>Scores, schedule, livestreams, and the team chat live in the GameChanger app.</p>
+        <a class="gc-btn" href="https://web.gc.com/teams/nMbatpySRgm9/2026-fall-lake-baseball---arsenal-13u-black" target="_blank" rel="noopener">Team Chat on GameChanger ↗</a>
+      </div>
+      <div class="cta plain" data-team-section="baseball">
+        <h3>Follow the Team — Baseball</h3>
+        <p>Photos, scores, and updates all season long on the Lake Baseball Facebook page.</p>
+        <a class="fb-btn" href="https://www.facebook.com/61590269262437" target="_blank" rel="noopener">Lake Baseball on Facebook ↗</a>
+      </div>
+      <div class="cta base" data-team-section="hockey">
+        <h3>Team Chat — Hockey</h3>
+        <p>Team chat lives in SportsEngine (app / Team Center only) — open the team page, sign in, then use the Chat tab.</p>
+        <a class="btn btn-green" href="https://team.ui.sportngin.com/team/11f18223-c97e-c36a-92dc-02816544704d/schedule" target="_blank" rel="noopener">💬 Team Chat — SportsEngine ↗</a>
+      </div>
+      <div class="cta plain" data-team-section="hockey">
+        <h3>Follow the Team — Hockey</h3>
+        <p>News and updates from Everett Youth Hockey on Facebook.</p>
+        <a class="fb-btn" href="https://www.facebook.com/share/1AEdr7VnQw/?mibextid=wwXIfr" target="_blank" rel="noopener">Everett Youth Hockey on Facebook ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Latest changes: on each site update, REPLACE the list below with only
+       that update's changes. Do not append or keep earlier history here. -->
   <footer>
     <p style="margin:0 0 6px"><strong>Sports Teams — Lake Baseball Arsenal 13U Black · 18UC Jr Silvertips</strong></p>
-    <p style="margin:0">Combined Nov 23, 2026 from the two team sites. Baseball: schedule and team pages from GameChanger and the team Notion site (updated Nov 23, 2026). Hockey: schedule, roster, and practices from SportsEngine / Everett Youth Hockey, verified Dec 17, 2026; action items from the SportsEngine team chat read Dec 22, 2026. Times and locations can change — confirm in GameChanger or SportsEngine before heading out. Hockey hero artwork is an illustration, not a team photo.</p>
+    <p style="margin:0 0 4px"><strong>Latest changes — December 29, 2026</strong></p>
+    <ul style="margin:0;padding-left:20px">
+      <li>December 29, 2026 — the Jan 9, 9:30 AM game venue was corrected to Angel of the Winds Arena - Main.</li>
+    </ul>
+    <p style="margin:8px 0 0">Hockey schedule verified December 29, 2026.</p>
   </footer>
 </main>
 
@@ -1017,7 +999,7 @@ document.querySelectorAll('.bfilter').forEach(function(btn){
     var when=nextRow.querySelector('.date-when').textContent.trim();
     if(strip) strip.innerHTML='Next up: <strong>'+what+'</strong> — '+when;
   }
-  var labels={all:'16 dates · 2026–27 season',payments:'4 payments · $2,000 total',tournaments:'8 tournaments · Feb – May 2027',deadlines:'4 deadlines · orders, contracts & volunteer hours'};
+  var labels={all:'12 dates · 2026–27 season',tournaments:'8 tournaments · Feb – May 2027',deadlines:'4 deadlines · orders, contracts & volunteer hours'};
   var countEl=document.getElementById('bDatesCount');
   document.querySelectorAll('.dfilter').forEach(function(btn){
     btn.addEventListener('click', function(){
@@ -1032,6 +1014,7 @@ document.querySelectorAll('.bfilter').forEach(function(btn){
 /* ---------- Hockey data ---------- */
 var HOME_V={name:"Angel of the Winds Arena",rink:"Everett Community Ice Rink",addr:"2000 Hewitt Ave, Everett, WA 98201",q:"Angel+of+the+Winds+Arena+2000+Hewitt+Ave+Everett+WA+98201"};
 var COMMUNITY_V={name:"Angel of the Winds Community Ice Rink",rink:"",addr:"2000 Hewitt Ave, Everett, WA 98201",q:"Angel+of+the+Winds+Community+Ice+Rink+2000+Hewitt+Ave+Everett+WA+98201"};
+var ARENA_MAIN_V={name:"Angel of the Winds Arena - Main",rink:"",addr:"2000 Hewitt Ave, Everett, WA 98201",q:"Angel+of+the+Winds+Arena+-+Main+2000+Hewitt+Ave+Everett+WA+98201"};
 var APPLE_V={name:"Town Toyota Center",rink:"Community Rink",addr:"Wenatchee, WA",q:"Town+Toyota+Center+Wenatchee+WA"};
 var HOCK_GAMES=[
   {dow:"Sat",dom:"26",mon:"Sep 2026",date:"Sat, Sep 26, 2026",time:"7:20–8:50 PM",opp:"U18C Bellingham",home:true,venue:HOME_V},
@@ -1048,7 +1031,7 @@ var HOCK_GAMES=[
   {dow:"Sun",dom:"6",mon:"Dec 2026",date:"Sun, Dec 6, 2026",time:"12:00–1:00 PM",opp:"Tacoma Rockets 18U Forbes",home:false,venue:{name:"Tacoma Twin Rinks",rink:"South 1",addr:"2645 S 80th St, Tacoma, WA 98409",q:"Tacoma+Twin+Rinks+2645+S+80th+St+Tacoma+WA+98409"},res:"W 14–0",rc:"w"},
   {dow:"Sat",dom:"12",mon:"Dec 2026",date:"Sat, Dec 12, 2026",time:"8:20–9:35 PM",opp:"Sno-King 18U C Gachet",home:false,venue:{name:"Sno-King Ice Arena — Kirkland",rink:"",addr:"14326 124th Ave NE, Kirkland, WA 98034",q:"Sno-King+Ice+Arena+14326+124th+Ave+NE+Kirkland+WA+98034"}},
   {dow:"Sat",dom:"19",mon:"Dec 2026",date:"Sat, Dec 19, 2026",time:"7:25–8:40 PM",opp:"SJHA 18U Spartans",home:false,venue:{name:"Lynnwood Ice Center",rink:"Main Ice",addr:"19803 68th Avenue West, Lynnwood, WA 98036",q:"Lynnwood+Ice+Center+19803+68th+Ave+W+Lynnwood+WA+98036"}},
-  {dow:"Sat",dom:"9",mon:"Jan 2027",date:"Sat, Jan 9, 2027",time:"9:30–10:30 AM",opp:"SJHA 18U Americans",home:true,venue:COMMUNITY_V,upcoming:true,next:true},
+  {dow:"Sat",dom:"9",mon:"Jan 2027",date:"Sat, Jan 9, 2027",time:"9:30–10:30 AM",opp:"SJHA 18U Americans",home:true,venue:ARENA_MAIN_V,upcoming:true,next:true},
   {dow:"Sat",dom:"9",mon:"Jan 2027",date:"Sat, Jan 9, 2027",time:"6:50–7:50 PM",opp:"Sno-King 18U C Gachet",home:true,venue:COMMUNITY_V,upcoming:true},
   {dow:"Sat",dom:"16",mon:"Jan 2027",date:"Sat, Jan 16, 2027",time:"8:30–9:45 AM",opp:"Wenatchee Jr Wild 18U",home:false,neutral:true,venue:APPLE_V,upcoming:true},
   {dow:"Sat",dom:"16",mon:"Jan 2027",date:"Sat, Jan 16, 2027",time:"5:30–6:45 PM",opp:"SJHA 18U Spartans",home:false,neutral:true,venue:APPLE_V,upcoming:true},
@@ -1064,7 +1047,7 @@ var HOCK_ROSTER=[
 var HOCK_PRACTICES=[
   {month:"September 2026",open:false,items:[["Wed Sep 9","8:30–9:30 PM · Community Rink"],["Sat Sep 12","8:00–9:00 PM · Full Ice"],["Mon Sep 14","8:30–9:30 PM"],["Wed Sep 16","6:50–8:05 PM"],["Sat Sep 19","9:00–10:15 PM · Full Ice"],["Mon Sep 21","8:30–9:30 PM"],["Wed Sep 23","6:50–8:05 PM"],["Mon Sep 28","8:30–9:30 PM"],["Wed Sep 30","6:50–8:05 PM"]]},
   {month:"October 2026",open:false,items:[["Mon Oct 5","8:30–9:30 PM"],["Mon Oct 12","8:30–9:30 PM"],["Wed Oct 21","6:50–8:05 PM"],["Fri Oct 23","9:30–10:30 PM · Zamboni Side"],["Wed Oct 28","6:50–8:05 PM · Zamboni Side"]]},
-  {month:"November 2026",open:true,items:[["Wed Nov 4","6:50–8:05 PM"],["Fri Nov 13","9:30–10:30 PM · Full Ice"],["Fri Nov 20","9:30–10:30 PM · Full Ice"],["Mon Nov 23","8:30–9:30 PM · Tonight"],["Wed Nov 25","6:50–8:05 PM"],["Sat Nov 28","6:50–8:05 PM · Full Ice"],["Mon Nov 30","8:25–9:25 PM · Zamboni Side"]]},
+  {month:"November 2026",open:false,items:[["Wed Nov 4","6:50–8:05 PM"],["Fri Nov 13","9:30–10:30 PM · Full Ice"],["Fri Nov 20","9:30–10:30 PM · Full Ice"],["Mon Nov 23","8:30–9:30 PM · Tonight"],["Wed Nov 25","6:50–8:05 PM"],["Sat Nov 28","6:50–8:05 PM · Full Ice"],["Mon Nov 30","8:25–9:25 PM · Zamboni Side"]]},
   {month:"December 2026",open:false,items:[["Wed Dec 2","6:50–8:05 PM"],["Mon Dec 7","8:30–9:30 PM"]]},
   {month:"January 2027",open:false,items:[["Mon Jan 4","8:30–9:30 PM"],["Wed Jan 6","6:50–8:05 PM"],["Mon Jan 11","8:30–9:30 PM"],["Wed Jan 13","6:50–8:05 PM"],["Mon Jan 18","8:30–9:30 PM"],["Wed Jan 20","6:50–8:05 PM"],["Mon Jan 25","8:30–9:30 PM"],["Wed Jan 27","6:50–8:05 PM"]]},
   {month:"February 2027",open:false,items:[["Mon Feb 1","8:30–9:30 PM"],["Wed Feb 3","6:50–8:05 PM"],["Mon Feb 8","8:30–9:30 PM"],["Wed Feb 10","6:50–8:05 PM"],["Mon Feb 15","8:30–9:30 PM"],["Wed Feb 17","6:50–8:05 PM"],["Mon Feb 22","8:30–9:30 PM"],["Wed Feb 24","6:50–8:05 PM"]]},
@@ -1148,23 +1131,290 @@ document.querySelectorAll('.hfilter').forEach(function(btn){
 });
 renderHock('all'); renderHockRoster(); renderHockPractices();
 
-/* ---------- Coming up: drop past rows automatically ---------- */
+/* ---------- Month panels: expand only the current month ----------
+   Applies to every month-grouped collapsible schedule section: the
+   baseball practices/events months and the hockey practice months.
+   The current month comes from the viewer's date, so the open panel
+   rolls forward on its own as months pass — no hand edits needed.
+   Each panel is matched by its "Month YYYY" heading, so months added
+   by a later schedule sync are handled the same way. If the current
+   month has no panel in a section, all of that section's months stay
+   closed. Visitors can still open or close any month by hand. */
 (function(){
+  var MONTH_NAMES=['january','february','march','april','may','june','july','august','september','october','november','december'];
+  var now=new Date();
+  var curMonth=now.getMonth(), curYear=now.getFullYear();
+  function applyCurrentMonth(container){
+    if(!container) return;
+    container.querySelectorAll('details').forEach(function(d){
+      var head=d.querySelector('summary span') || d.querySelector('summary');
+      var text=head ? head.textContent.trim().toLowerCase() : '';
+      var m=text.match(/^(january|february|march|april|may|june|july|august|september|october|november|december)\s+(\d{4})\b/);
+      if(!m) return;
+      d.open = MONTH_NAMES.indexOf(m[1])===curMonth && +m[2]===curYear;
+    });
+  }
+  applyCurrentMonth(document.querySelector('[data-bgroup="pe"]'));
+  applyCurrentMonth(document.getElementById('hock-practices'));
+})();
+
+/* ---------- Auto summaries: Coming up + On the Ice This Week ----------
+   Both lists are rebuilt on every page load from the schedule data itself:
+   baseball games (BASE_GAMES), baseball practices/events (the month tables),
+   hockey games (HOCK_GAMES), hockey practices (HOCK_PRACTICES), and dated
+   hockey event cards. Edit a schedule and the summaries follow; anything
+   whose date has passed drops off on its own. Action/event/fundraiser cards
+   marked Done, Settled, or Handled are removed automatically (the Family
+   Travel Tracker's Booked/Confirmed hotels are not action items and stay),
+   and dated event cards are removed once their date has passed. Past
+   games/results history in the schedule sections is untouched. */
+(function(){
+  var MONTHS={jan:0,feb:1,mar:2,apr:3,may:4,jun:5,jul:6,aug:7,sep:8,oct:9,nov:10,dec:11};
+  var MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  var DOW=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+  var MONTH_RE='(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)';
   var today=new Date(); today.setHours(0,0,0,0);
-  function parseISO(s){ return new Date(s+'T00:00:00'); }
+
+  function parseDateRange(str){
+    if(!str) return null;
+    var yearMatch=String(str).match(/(\d{4})/); if(!yearMatch) return null;
+    var year=+yearMatch[1];
+    var re=new RegExp(MONTH_RE+'[a-z]*\\.?\\s+(\\d{1,2})','g'), m, found=[];
+    while((m=re.exec(str))!==null){ found.push({mon:MONTHS[m[1].toLowerCase()],day:+m[2]}); }
+    if(!found.length) return null;
+    var first=found[0], last=found[found.length-1];
+    var startYear=year, endYear=year;
+    if(found.length>1 && last.mon<first.mon){ startYear=year-1; } /* "Dec 30 – Jan 2, 2027" */
+    return {start:new Date(startYear,first.mon,first.day), end:new Date(endYear,last.mon,last.day)};
+  }
+  function parseTime(str){
+    if(!str || /all day/i.test(str)) return {minutes:0,label:'—',allDay:true};
+    var m=String(str).match(/(\d{1,2}):(\d{2})\s*(AM|PM)?/i);
+    if(!m) return {minutes:0,label:'—',allDay:false};
+    var mer=m[3];
+    if(!mer){ var m2=String(str).match(/(AM|PM)/i); mer=m2?m2[1]:null; }
+    var h=(+m[1])%12; if(mer && /pm/i.test(mer)) h+=12;
+    return {minutes:h*60+(+m[2]), label:m[1]+':'+m[2]+(mer?' '+mer.toUpperCase():''), allDay:false};
+  }
+  function sameDay(a,b){ return a.getFullYear()===b.getFullYear() && a.getMonth()===b.getMonth() && a.getDate()===b.getDate(); }
+  function fmtDay(d){ return DOW[d.getDay()]+' '+MON[d.getMonth()]+' '+d.getDate(); }
+  function fmtWhen(item){
+    if(item.end>item.start){
+      if(item.start.getMonth()===item.end.getMonth() && item.start.getFullYear()===item.end.getFullYear()){
+        return MON[item.start.getMonth()]+' '+item.start.getDate()+'–'+item.end.getDate()+', '+item.end.getFullYear();
+      }
+      return MON[item.start.getMonth()]+' '+item.start.getDate()+' – '+MON[item.end.getMonth()]+' '+item.end.getDate()+', '+item.end.getFullYear();
+    }
+    return fmtDay(item.start)+(sameDay(item.start,today)?' · Today':'');
+  }
+
+  /* Remove anything marked Done / Settled / Handled. */
+  document.querySelectorAll('.action-card,.event-card,.fundraiser').forEach(function(el){
+    var st=el.querySelector('.status,.due');
+    var txt=st?st.textContent.trim().toLowerCase():'';
+    var ds=(el.getAttribute('data-status')||'').trim().toLowerCase();
+    if(/^(done|settled|handled)\b/.test(txt) || /^(done|settled|handled)\b/.test(ds)) el.remove();
+  });
+
+  var items=[], seen={};
+  function add(item){
+    if(!item || !item.start || item.end<today) return;
+    var key=item.team+'|'+item.start.getTime()+'|'+item.minutes+'|'+(item.bold||item.rest);
+    if(seen[key]) return; seen[key]=true;
+    items.push(item);
+  }
+
+  try{
+    /* Baseball games / tournaments */
+    BASE_GAMES.forEach(function(g){
+      var r=parseDateRange(g.date); if(!r) return;
+      var t=parseTime(g.time), title, rest;
+      if(/^TBD\s*—\s*/.test(g.opp)) title=g.opp.replace(/^TBD\s*—\s*/,'').replace(/\s*\(tournament\)\s*$/i,'');
+      else if(g.opp==='TBD') title='Game — opponent TBD';
+      else title='Game '+(g.ha==='Home'?'vs ':'at ')+g.opp;
+      var loc=(g.loc && g.loc!=='No location listed')?g.loc:'';
+      rest=t.allDay ? ((loc?' — '+loc:'')+' · all day') : (' '+g.time+(loc?' — '+loc:''));
+      add({start:r.start,end:r.end,minutes:t.minutes,team:'baseball',bold:title,rest:rest});
+    });
+
+    /* Baseball practices & team events, from the month tables */
+    document.querySelectorAll('[data-bgroup="pe"] details').forEach(function(d){
+      var head=d.querySelector('summary span');
+      var yearMatch=head?head.textContent.match(/(\d{4})/):null; if(!yearMatch) return;
+      var year=+yearMatch[1];
+      d.querySelectorAll('tr[data-bcat]').forEach(function(row){
+        var cells=row.querySelectorAll('td'); if(cells.length<3) return;
+        var dm=cells[0].textContent.match(new RegExp(MONTH_RE+'[a-z]*\\.?\\s+(\\d{1,2})','i')); if(!dm) return;
+        var date=new Date(year,MONTHS[dm[1].toLowerCase()],+dm[2]);
+        var time=cells[1].textContent.trim();
+        var desc=cells[2].textContent.trim().replace(/\s+/g,' ');
+        var t=parseTime(time), parts=desc.split(' — '), bold=null, rest;
+        if(row.getAttribute('data-bcat')==='practices'){
+          rest=parts[0]+' '+time+(parts.length>1?' — '+parts.slice(1).join(' — '):'');
+        }else{
+          bold=parts[0];
+          rest=' '+time+(parts.length>1?' — '+parts.slice(1).join(' — '):'');
+        }
+        add({start:date,end:date,minutes:t.minutes,team:'baseball',bold:bold,rest:rest});
+      });
+    });
+
+    /* Hockey games */
+    HOCK_GAMES.forEach(function(g){
+      var r=parseDateRange(g.date); if(!r) return;
+      var t=parseTime(g.time);
+      var venue=g.venue.name+((g.venue.rink && g.venue.name.indexOf(g.venue.rink)===-1)?', '+g.venue.rink:'');
+      var title='Game '+((g.home||g.neutral)?'vs ':'at ')+g.opp;
+      add({start:r.start,end:r.end,minutes:t.minutes,team:'hockey',bold:title,
+           rest:' '+g.time+' — '+venue, iceSub:title+' · '+venue, startLabel:t.label});
+    });
+
+    /* Hockey practices */
+    HOCK_PRACTICES.forEach(function(group){
+      var yearMatch=group.month.match(/(\d{4})/); if(!yearMatch) return;
+      var year=+yearMatch[1];
+      group.items.forEach(function(it){
+        var dm=it[0].match(new RegExp(MONTH_RE+'[a-z]*\\.?\\s+(\\d{1,2})','i')); if(!dm) return;
+        var date=new Date(year,MONTHS[dm[1].toLowerCase()],+dm[2]);
+        var detail=it[1].split('·').map(function(s){ return s.trim(); });
+        var time=detail[0];
+        var extras=detail.slice(1).filter(function(x){ return x && !/^(tonight|last listed)$/i.test(x); });
+        var loc=extras.length?extras.join(' · ')+', Everett':'Everett';
+        var t=parseTime(time);
+        add({start:date,end:date,minutes:t.minutes,team:'hockey',bold:null,
+             rest:'Practice '+time+' — '+loc, iceSub:'Practice · '+loc, startLabel:t.label});
+      });
+    });
+
+    /* Hockey team events, from the event cards. A tournament-weekend card
+       whose games are already in the schedule is not listed twice; dated
+       event cards drop off the page once their date has passed. */
+    document.querySelectorAll('.events-grid .event-card').forEach(function(card){
+      var whenEl=card.querySelector('.when'), titleEl=card.querySelector('h4');
+      if(!whenEl || !titleEl) return;
+      var r=parseDateRange(whenEl.textContent); if(!r) return; /* e.g. Home Rink card */
+      if(r.end<today){ card.remove(); return; }
+      var title=titleEl.textContent.trim();
+      if(/tournament/i.test(title)){
+        var overlapsGame=HOCK_GAMES.some(function(g){
+          var gr=parseDateRange(g.date);
+          return gr && gr.start>=r.start && gr.start<=r.end;
+        });
+        if(overlapsGame) return;
+      }
+      var timePart='';
+      whenEl.textContent.split('·').forEach(function(p){ if(/\d+:\d+/.test(p)) timePart=p.trim(); });
+      var t=parseTime(timePart||'All Day');
+      var pEl=card.querySelector('p');
+      var note=pEl?pEl.textContent.trim().replace(/\s+/g,' '):'';
+      add({start:r.start,end:r.end,minutes:t.minutes,team:'hockey',bold:title,
+           rest:(timePart?' '+timePart:'')+(note?' · '+note:''),
+           iceSub:title+(note?' · '+note:''), startLabel:t.label});
+    });
+  }catch(err){
+    if(window.console && console.error) console.error('Auto summary derivation failed; keeping fallback lists.', err);
+    items=[];
+  }
+
+  if(!items.length){
+    /* Fallback: keep the hand-written rows, still dropping past ones. */
+    var visible=0;
+    document.querySelectorAll('#week-list .week-row[data-date]').forEach(function(r){
+      var end=new Date((r.getAttribute('data-end')||r.getAttribute('data-date'))+'T00:00:00');
+      if(end<today) r.classList.add('is-past'); else visible++;
+    });
+    var empty0=document.getElementById('week-empty');
+    if(empty0) empty0.classList.toggle('hidden', visible>0);
+    return;
+  }
+
+  items.sort(function(a,b){
+    if(a.start-b.start) return a.start-b.start;
+    if(a.minutes-b.minutes) return a.minutes-b.minutes;
+    if(a.team!==b.team) return a.team<b.team?-1:1;
+    var at=a.bold||a.rest, bt=b.bold||b.rest;
+    return at<bt?-1:(at>bt?1:0);
+  });
+
+  /* ----- Coming up — both teams ----- */
+  var list=document.getElementById('week-list');
+  if(list){
+    list.innerHTML='';
+    var lastMonthKey='';
+    items.forEach(function(item){
+      var monthKey=item.start.getFullYear()+'-'+item.start.getMonth();
+      if(monthKey!==lastMonthKey){
+        lastMonthKey=monthKey;
+        var h=document.createElement('h3');
+        h.className='week-month';
+        h.textContent=item.start.toLocaleDateString('en-US',{month:'long',year:'numeric'});
+        list.appendChild(h);
+      }
+      var row=document.createElement('div'); row.className='week-row';
+      var when=document.createElement('span'); when.className='week-when'; when.textContent=fmtWhen(item);
+      var what=document.createElement('span'); what.className='week-what';
+      if(item.bold){
+        var strong=document.createElement('strong'); strong.textContent=item.bold;
+        what.appendChild(strong);
+        what.appendChild(document.createTextNode(item.rest));
+      }else{
+        what.textContent=item.rest;
+      }
+      var pill=document.createElement('span');
+      pill.className='pill '+(item.team==='baseball'?'base':'hock');
+      pill.textContent=item.team==='baseball'?'Baseball':'Hockey';
+      row.appendChild(when); row.appendChild(what); row.appendChild(pill);
+      list.appendChild(row);
+    });
+  }
   var asof=document.getElementById('week-asof');
   if(asof){
-    var fmt=today.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric'});
-    asof.textContent='As of '+fmt+'. Soonest first, across baseball and hockey.';
+    asof.textContent='As of '+today.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric'})+
+      ' · '+items.length+' upcoming games, practices, and team events, soonest first.';
   }
-  var visible=0;
-  document.querySelectorAll('#week-list .week-row[data-date]').forEach(function(r){
-    var end=parseISO(r.getAttribute('data-end')||r.getAttribute('data-date'));
-    if(end<today){ r.classList.add('is-past'); }
-    else { visible++; }
-  });
   var empty=document.getElementById('week-empty');
-  if(empty) empty.classList.toggle('hidden', visible>0);
+  if(empty) empty.classList.add('hidden');
+
+  /* ----- On the Ice This Week -----
+     This week's hockey items (today through the next 7 days); if that is
+     fewer than five, the next five hockey items so the card is never stale
+     or empty while hockey remains on the schedule. */
+  var hockey=items.filter(function(i){ return i.team==='hockey'; });
+  var windowEnd=new Date(today); windowEnd.setDate(windowEnd.getDate()+7);
+  var inWindow=hockey.filter(function(i){ return i.start<=windowEnd; });
+  var chosen=inWindow.length>=5?inWindow.slice(0,8):hockey.slice(0,5);
+  var iceList=document.getElementById('ice-list');
+  var iceRange=document.getElementById('ice-range');
+  if(iceList){
+    iceList.innerHTML='';
+    if(!chosen.length){
+      var li0=document.createElement('li');
+      var div0=document.createElement('div'); div0.textContent='No upcoming hockey on the schedule.';
+      li0.appendChild(div0); iceList.appendChild(li0);
+      if(iceRange) iceRange.textContent='Hockey';
+    }else{
+      var tomorrow=new Date(today); tomorrow.setDate(tomorrow.getDate()+1);
+      chosen.forEach(function(item){
+        var li=document.createElement('li');
+        var div=document.createElement('div');
+        div.textContent=fmtDay(item.start)+
+          (sameDay(item.start,today)?' · Today':(sameDay(item.start,tomorrow)?' · Tomorrow':''));
+        var small=document.createElement('small');
+        small.textContent=item.iceSub||item.bold||item.rest;
+        div.appendChild(small);
+        var strong=document.createElement('strong');
+        strong.textContent=item.startLabel||'—';
+        li.appendChild(div); li.appendChild(strong);
+        iceList.appendChild(li);
+      });
+      if(iceRange){
+        var last=chosen[chosen.length-1].start;
+        iceRange.textContent='Hockey · '+MON[today.getMonth()]+' '+today.getDate()+' – '+
+          MON[last.getMonth()]+' '+last.getDate()+
+          (last.getFullYear()!==today.getFullYear()?', '+last.getFullYear():'');
+      }
+    }
+  }
 })();
 </script>
 </body>
